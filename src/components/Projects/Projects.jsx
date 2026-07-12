@@ -1,9 +1,9 @@
 import "./Projects.css";
 
-import ecommerce from "../../assets/image/ecommerce.png";
-import customer from "../../assets/image/customer.png";
-import hmi from "../../assets/image/hmi.jpeg";
-import ml from "../../assets/image/ml.png";
+import ecommerce from "../../assets/Image/ecommerce.png";
+import customer from "../../assets/Image/customer.png";
+import hmi from "../../assets/Image/hmi.jpeg";
+import ml from "../../assets/Image/ml.png";
 
 const projects = [
 
